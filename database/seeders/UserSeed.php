@@ -15,7 +15,7 @@ class UserSeed extends Seeder
     {
         
         User::create([
-            'name' => 'Israel Galvan',
+            'name' => 'israel Galvan',
             'email' => 'Igalvan@utt.edu.mx',
             'password' => bcrypt('password'),
         ]);
